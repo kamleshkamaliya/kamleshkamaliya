@@ -5,6 +5,7 @@ I'm a Senior Web Developer with over 9+ years of hands-on experience, specializi
 My core expertise lies in two powerful platforms:
 * **HubSpot CMS:** Crafting bespoke, easy-to-manage themes and websites.
 * **Shopify E-commerce:** Building unique, high-converting stores from Figma/Sketch designs.
+* **WordPress Development:** Creating custom, Transforming Figma/Sketch designs into custom, high-performance WordPress themes.
 
 I'm passionate about writing ✨ **clean, efficient, and high-quality code** ✨ that prioritizes speed, performance, and a great user experience.
 
@@ -50,6 +51,20 @@ Here's a breakdown of the technologies I use:
 * Performance Optimization & Core Web Vitals
 * B2B (Wholesale) & B2C Site Development
 
+#### **WordPress Development**
+* Building custom themes from designs (Figma/Sketch to **WordPress**)
+* Custom Post Types (CPT) & Advanced Custom Fields (ACF) architecture
+* Secure, highly scalable theme development
+* Performance Optimization & Core Web Vitals
+* B2B Corporate Sites & Bespoke Portfolios
+
+#### **Full-Stack Development**
+* Custom Web Application Development (**MERN** Stack)
+* Frontend Engineering (React, Modern JavaScript, HTML5/CSS3)
+* Backend Architecture (Node.js, Express)
+* Database Management (MongoDB) & RESTful API Integrations
+
+
 ---
 
 ### 🚀 Project Highlights
@@ -70,6 +85,16 @@ I've had the privilege of building high-performance websites for a diverse range
 * **US Beverage Giant:** The official D2C e-commerce store for a well-known national brand.
 * **Health & Wellness Supplements:** A high-conversion store for a popular supplement brand.
 * **Men's Grooming:** A custom-themed Shopify store for a fast-growing D2C brand.
+
+#### WordPress Projects
+* **Corporate Tech Firm:** A high-performance, custom-coded WordPress theme built directly from Figma designs.
+* **B2B Logistics Company:** A secure, scalable corporate website featuring a completely bespoke theme.
+* **Creative Design Agency:** A fast, pixel-perfect portfolio site translated perfectly from complex Sketch designs.
+
+#### Full-Stack Projects
+* **SaaS Analytics Dashboard:** A custom web application built with React and Node.js for real-time data tracking.
+* **Internal Inventory System:** A secure MERN-stack application designed to streamline internal business operations.
+* **Interactive Booking Portal:** A robust full-stack solution featuring complex frontend logic and seamless database integration.
 
 ---
 
