@@ -102,4 +102,5 @@ I've had the privilege of building high-performance websites for a diverse range
 
 I'm always open to discussing new projects or collaboration opportunities.
 
-* _(Feel free to add your professional email here)_
+* **Connect with me on [LinkedIn](https://www.linkedin.com/in/kamlesh-kamaliya/)**
+
